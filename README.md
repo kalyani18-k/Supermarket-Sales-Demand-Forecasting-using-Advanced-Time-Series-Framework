@@ -1,0 +1,2 @@
+# Supermarket-Sales-Demand-Forecasting-using-Advanced-Time-Series-Framework
+Supermarket Sales Demand Forecasting using SARIMAX: A time-series forecasting project that predicts daily supermarket sales using Python. Includes data preprocessing, EDA, ADF stationarity testing, Auto-ARIMA model selection, SARIMAX forecasting, and performance evaluation (RMSE &amp; MAPE) to support inventory planning and business decisions.
